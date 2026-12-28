@@ -418,8 +418,7 @@ ChatGPT assisted with Python, SQL, data interpretation, documentation and projec
 - Checked statistical confidence intervals.
 - Removed unsupported causal claims or labelled them as hypotheses.
 
-**AI plan/tier used:** [Enter the actual ChatGPT plan/tier used during this project. Do not describe a paid tier as free.]
-
+**AI plan/tier used:** ChatGpt Plus plan used.
 AI-generated outputs were treated as suggestions and not accepted without verification.
 
 ## E5. Limitations and Next Steps
